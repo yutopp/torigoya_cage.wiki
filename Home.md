@@ -29,12 +29,15 @@ torigoya_cage
 #### 実行
 `host.build.sh`がビルド，`host.run.sh`が実行をするスクリプトです．
 実機，もしくは仮想環境上で，順にこのスクリプトを実行すると，バックエンドのホスティングが可能です．
-*実機で実行する場合は，データの消失に注意して下さい*
+***実機で実行する場合は，データの消失に注意して下さい．***
 
 #### テスト
 配置をした後，`torigoya_cage`ディレクトリ上で，`vagrant up`と`vagrant ssh`を行い，`cd /vagrant`で移動して下さい．
+
 Vagrantでは，`port: 23432`を開放するので，外部からは`localhost:23432`で利用する事ができます．
+
 テストを行う前に，`torigoya_factory`が起動しているかを確認して下さい．("torigoya_factory の開発"を参照)
+
 `host.unittest.sh`がユニットテストを行うスクリプトです．仮想環境上でこのスクリプトを実行し，PASSになれば，成功です．
 
 ### torigoya_factory の開発
