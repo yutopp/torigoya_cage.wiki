@@ -27,7 +27,7 @@ torigoya_cage
 ### torigoya_cage の開発
 開発はホストマシンで行い，デバッグやテストは仮想環境で行います．
 #### 実行
-`host.build.sh`がビルド，`host.run.sh`が実行をするスクリプトです．
+`host.build.sh`がビルド，`host.run.sh`が起動のスクリプトです．
 実機，もしくは仮想環境上で，順にこのスクリプトを実行すると，バックエンドのホスティングが可能です．
 ***実機で実行する場合は，データの消失に注意して下さい．***
 
@@ -41,6 +41,9 @@ Vagrantでは，`port: 23432`を開放するので，外部からは`localhost:2
 `host.unittest.sh`がユニットテストを行うスクリプトです．仮想環境上でこのスクリプトを実行し，PASSになれば，成功です．
 
 ### torigoya_factory の開発
+#### デバッグ用の起動方法
+[torigoya_factory / README.md : Debugging](https://github.com/yutopp/torigoya_factory/blob/master/README.md#debugging) を実行して下さい
+
 ### torigoya_proc_profiles の開発
 ### torigoya_package_scripts の開発
 
