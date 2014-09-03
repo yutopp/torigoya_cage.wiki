@@ -45,7 +45,8 @@ Vagrantでは，`port: 23432`を開放するので，外部からは`localhost:2
 [torigoya_factory / README.md : Debugging](https://github.com/yutopp/torigoya_factory/blob/master/README.md#debugging) を実行して下さい
 
 ### torigoya_proc_profiles の開発
+
+
 ### torigoya_package_scripts の開発
-
-
+[スクリプトの書き方](https://github.com/yutopp/torigoya_package_scripts/wiki)
 
