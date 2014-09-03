@@ -31,8 +31,10 @@ torigoya_cage
 実機，もしくは仮想環境上で，順にこのスクリプトを実行すると，バックエンドのホスティングが可能です．
 ***実機で実行する場合は，データの消失に注意して下さい．***
 
+`Ubuntu 14.04 64bit`のみサポートされています．
+
 #### テスト
-配置をした後，`torigoya_cage`ディレクトリ上で，`vagrant up`と`vagrant ssh`を行い，`cd /vagrant`で移動して下さい．
+リポジトリの配置をした後，`torigoya_cage`ディレクトリ上で，`vagrant up`と`vagrant ssh`を行い，`cd /vagrant`で移動して下さい．
 
 (**Releaseモードでのみ**)Vagrantでは，`port: 23432`を開放するので，外部からは`localhost:23432`で利用する事ができます．
 
