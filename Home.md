@@ -42,7 +42,10 @@ Vagrantでは，`port: 23432`を開放するので，外部からは`localhost:2
 
 ### torigoya_factory の開発
 #### デバッグ用の起動方法
-[torigoya_factory / README.md : Debugging](https://github.com/yutopp/torigoya_factory/blob/master/README.md#debugging) を実行して下さい
+[torigoya_factory / README.md : Debugging](https://github.com/yutopp/torigoya_factory/blob/master/README.md#debugging) を実行して下さい．
+
+上記の方法で`torigoya_factory`を起動すると，`torigoya_cage`のVM内から`torigoya_factory`と通信が出来るようになります．
+また，ホストマシンから`torigoya_factory`へのアクセスは，`http://localhost:58080/`と`http://localhost:50080/`で可能です．
 
 ### torigoya_proc_profiles の開発
 
