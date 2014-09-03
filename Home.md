@@ -34,11 +34,13 @@ torigoya_cage
 #### テスト
 配置をした後，`torigoya_cage`ディレクトリ上で，`vagrant up`と`vagrant ssh`を行い，`cd /vagrant`で移動して下さい．
 
-Vagrantでは，`port: 23432`を開放するので，外部からは`localhost:23432`で利用する事ができます．
+(**Releaseモードでのみ**)Vagrantでは，`port: 23432`を開放するので，外部からは`localhost:23432`で利用する事ができます．
 
-テストを行う前に，`torigoya_factory`が起動しているかを確認して下さい．("torigoya_factory の開発"を参照)
+また，テストを行う前に，`torigoya_factory`が起動しているかを確認して下さい．("torigoya_factory の開発"を参照)
 
-`host.unittest.sh`がユニットテストを行うスクリプトです．仮想環境上でこのスクリプトを実行し，PASSになれば，成功です．
+`host.unittest.sh`がユニットテストを行うスクリプトです．仮想環境上でこのスクリプトを実行し，PASSになれば，cage自体のテストは成功です．
+
+`host.systemtest.sh`はシステム全体のテストを行うスクリプトです．実際に`torigoya_factory`と`torigoya_proc_profiles`のデータを利用し，全処理系が正しく動作するかテストを行います．仮想環境上でこのスクリプトを実行し，PASSになれば，cageは正常に動作します．
 
 ### torigoya_factory の開発
 #### デバッグ用の起動方法
