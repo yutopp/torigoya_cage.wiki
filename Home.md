@@ -27,14 +27,14 @@ torigoya_cage
 ### torigoya_cage の開発
 開発はホストマシンで行い，デバッグやテストは仮想環境で行うことをおすすめします．ホスティングは実機でも仮想環境でも可能です．
 
-実機で行う場合は，`Ubuntu 14.04 64bit`環境のみサポートされています．仮想環境で行う場合は，ホストマシンの`torigoya_cage`ディレクトリ上で，`vagrant up`と`vagrant ssh`を行い仮想環境に接続した後，`cd /vagrant`で`torigoya_cage`と同等のディレクトリに移動してください．
+実機で行う場合は，`Ubuntu 14.04 64bit`環境のみサポートされています．
+
+仮想環境で行う場合は，ホストマシンでは`VirtualBox`と`Vagrant`がインストールされている必要があります．`torigoya_cage`ディレクトリ上で，`vagrant up`と`vagrant ssh`を行い仮想環境に接続した後，`cd /vagrant`で`torigoya_cage`と同等のディレクトリに移動してください．
 
 #### 実行
 `host.build.sh`がビルド，`host.run.sh`が起動のスクリプトです．
 実機，もしくは仮想環境上で，順にこのスクリプトを実行すると，バックエンドのホスティングが可能です．
 ***実機で実行する場合は，データの消失に注意して下さい．***
-
-`Ubuntu 14.04 64bit`のみサポートされています．
 
 #### テスト
 リポジトリの配置をした後，`torigoya_cage`ディレクトリ上で，`vagrant up`と`vagrant ssh`を行い，`cd /vagrant`で移動して下さい．
